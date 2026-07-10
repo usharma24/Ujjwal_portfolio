@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- SEO Optimization -->
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ujjwal Sharma | Premium AI &amp; Backend Engineer Portfolio</title>
+  <meta name="description" content="Portfolio of Ujjwal Sharma, an Integrated MSc(IT) student specializing in AI Engineering, Computer Vision, and Backend Development with Python, FastAPI, and Django."/>
+  <meta name="keywords" content="Ujjwal Sharma, AI Engineer, Backend Developer, Python Developer, Machine Learning, Computer Vision, Network Monitoring, Portfolio"/>
+  <meta name="author" content="Ujjwal Sharma"/>
+  <link rel="canonical" href="https://ujjwalsharma.dev"/>
+
+  <!-- OpenGraph Tags -->
+  <meta property="og:title" content="Ujjwal Sharma | AI &amp; Backend Engineer Portfolio"/>
+  <meta property="og:description" content="Explore projects, skills, and experience in AI, Computer Vision, and Backend Enterprise Software."/>
+  <meta property="og:image" content="{{ url_for('static', filename='uj.jpg') }}"/>
+  <meta property="og:url" content="https://ujjwalsharma.dev"/>
+  <meta property="og:type" content="website"/>
+
+  <!-- Twitter Card Tags -->
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="Ujjwal Sharma | AI &amp; Backend Engineer Portfolio"/>
+  <meta name="twitter:description" content="Explore projects, skills, and experience in AI, Computer Vision, and Backend Enterprise Software."/>
+  <meta name="twitter:image" content="{{ url_for('static', filename='uj.jpg') }}"/>
+
+  <!-- Google Fonts & FontAwesome -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+
+  <!-- Core Stylesheet Links -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}"/>
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ujjwal Sharma",
+    "jobTitle": "AI Engineer & Backend Developer",
+    "url": "https://ujjwalsharma.dev",
+    "sameAs": [
+      "https://github.com/usharma24",
+      "https://www.linkedin.com/in/ujjwal-d-sharma/"
+    ],
+    "alumniOf": {
+      "@type": "EducationalOrganization",
+      "name": "GLS University, Ahmedabad"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Particle Background Layer -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Glow Backdrop Elements -->
+  <div class="glow-orb orb-left"></div>
+  <div class="glow-orb orb-right"></div>
+
+  <!-- Glassmorphic Sticky Header -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="logo">
+        <i class="fa-solid fa-satellite logo-glow"></i> UJJWAL SHARMA
+      </a>
+      <nav class="nav-menu">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Interests</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <button class="hamburger" aria-label="Toggle Menu" id="hamburger-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="app-container">
+
+    <!-- Hero Section -->
+    <header class="hero-wrapper" id="hero">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <h1>Hi, I'm <span class="hero-gradient-text">Ujjwal Sharma</span></h1>
+          <p class="hero-subtitle">Final Year Integrated MSc(IT) Student &amp; AI Developer specializing in scalable backend engineering, computer vision solutions, and enterprise software systems.</p>
+          
+          <!-- Animated Statistics Counters -->
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number" data-target="8.28" data-float="true">0.00</span>
+              <span class="stat-label">CGPA</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="9" data-plus="true">0</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="20" data-plus="true">0</span>
+              <span class="stat-label">Technologies</span>
+            </div>
+          </div>
+
+          <div class="hero-buttons">
+            <a href="#contact" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+            <a href="#projects" class="btn btn-secondary"><i class="fa-solid fa-code"></i> View Work</a>
+          </div>
+        </div>
+        
+        <div class="hero-visual">
+          <div class="profile-wrapper">
+            <img src="{{ url_for('static', filename='uj.jpg') }}" alt="Ujjwal Sharma Profile Picture" class="profile-img" loading="eager"/>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="section-header">
+        <p class="section-subtitle">Discovery</p>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="glass-card">
+        <div class="about-grid">
+          <div class="about-info">
+            <h3>Professional Profile</h3>
+            <p class="about-summary">
+              Final year Integrated MSc(IT) student with strong foundations in programming, artificial intelligence, computer networking, system administration, and enterprise software architectures. Passionate about solving complex, real-world problems through AI workflows and high-performance backend engineering.
+            </p>
+            <div class="about-objectives">
+              <h4>Career Objective</h4>
+              <p>To leverage my skills in computer vision, deep learning, and robust API development using Django, FastAPI, and Flask to build state-of-the-art enterprise grade platforms and automation pipelines.</p>
+            </div>
+          </div>
+          <div class="about-strengths">
+            <h4>Core Strengths</h4>
+            <ul class="about-list">
+              <li>High Performance Backend Systems (FastAPI, Flask, Django)</li>
+              <li>Deep Learning &amp; Object Detection (YOLO, PyTorch, TensorFlow)</li>
+              <li>Enterprise Network Monitoring &amp; Automation (TCP/IP, Scapy)</li>
+              <li>Data-driven Predictive Analysis &amp; Data Mining</li>
+              <li>Resilient System Administration &amp; Containerization (Docker)</li>
+              <li>Strong Problem Solving, Communication, and Team Leadership</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="section-header">
+        <p class="section-subtitle">Expertise</p>
+        <h2 class="section-title">Technical Skills</h2>
+      </div>
+      
+      <div class="skills-grid">
+        <!-- Languages & Frontend -->
+        <div class="skills-category glass-card">
+          <h3 class="category-title"><i class="fa-solid fa-code"></i> Core Languages</h3>
+          <div class="skill-card-detailed">
+            <div class="skill-row">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-brands fa-python"></i> Python</span>
+                <span class="skill-percent">95%</span>
+              </div>
+              <div class="skill-progress-container">
+                <div class="skill-progress-bar" data-percent="95"></div>
+              </div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-brands fa-java"></i> Java</span>
+                <span class="skill-percent">80%</span>
+              </div>
+              <div class="skill-progress-container">
+                <div class="skill-progress-bar" data-percent="80"></div>
+              </div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-brands fa-js"></i> JavaScript</span>
+                <span class="skill-percent">75%</span>
+              </div>
+              <div class="skill-progress-container">
+                <div class="skill-progress-bar" data-percent="75"></div>
+              </div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-brands fa-html5"></i> HTML5 &amp; CSS3</span>
+                <span class="skill-percent">80%</span>
+              </div>
+              <div class="skill-progress-container">
+                <div class="skill-progress-bar" data-percent="80"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Backend Development -->
+        <div class="skills-category glass-card">
+          <h3 class="category-title"><i class="fa-solid fa-gears"></i> Backend Frameworks</h3>
+          <div class="skill-card-detailed">
+            <div class="skill-row">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-solid fa-server"></i> FastAPI</span>
+                <span class="skill-percent">85%</span>
+              </div>
+              <div class="skill-progress-container">
+                <div class="skill-progress-bar" data-percent="85"></div>
+              </div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-solid fa-server"></i> Flask</span>
+                <span class="skill-percent">85%</span>
+              </div>
+              <div class="skill-progress-container">
+                <div class="skill-progress-bar" data-percent="85"></div>
+              </div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-solid fa-rocket"></i> Django</span>
+                <span class="skill-percent">75%</span>
+              </div>
+              <div class="skill-progress-container">
+                <div class="skill-progress-bar" data-percent="75"></div>
+              </div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-brands fa-node-js"></i> Node.js &amp; Express</span>
+                <span class="skill-percent">70%</span>
+              </div>
+              <div class="skill-progress-container">
+                <div class="skill-progress-bar" data-percent="70"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- AI/ML & Computer Vision -->
+        <div class="skills-category glass-card">
+          <h3 class="category-title"><i class="fa-solid fa-brain"></i> Artificial Intelligence</h3>
+          <div class="skill-card-detailed">
+            <div class="skill-row">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-solid fa-fire"></i> PyTorch</span>
+                <span class="skill-percent">80%</span>
+              </div>
+              <div class="skill-progress-container">
+                <div class="skill-progress-bar" data-percent="80"></div>
+              </div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-solid fa-network-wired"></i> TensorFlow</span>
+                <span class="skill-percent">75%</span>
+              </div>
+              <div class="skill-progress-container">
+                <div class="skill-progress-bar" data-percent="75"></div>
+              </div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-solid fa-eye"></i> OpenCV &amp; YOLO</span>
+                <span class="skill-percent">85%</span>
+              </div>
+              <div class="skill-progress-container">
+                <div class="skill-progress-bar" data-percent="85"></div>
+              </div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-solid fa-face-smile"></i> Hugging Face / LLMs</span>
+                <span class="skill-percent">80%</span>
+              </div>
+              <div class="skill-progress-container">
+                <div class="skill-progress-bar" data-percent="80"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Infrastructure & Cloud -->
+        <div class="skills-category glass-card">
+          <h3 class="category-title"><i class="fa-solid fa-database"></i> Infrastructure</h3>
+          <div class="skill-card-detailed">
+            <div class="skill-row">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-brands fa-docker"></i> Docker &amp; Git</span>
+                <span class="skill-percent">85%</span>
+              </div>
+              <div class="skill-progress-container">
+                <div class="skill-progress-bar" data-percent="85"></div>
+              </div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-brands fa-aws"></i> AWS Cloud</span>
+                <span class="skill-percent">70%</span>
+              </div>
+              <div class="skill-progress-container">
+                <div class="skill-progress-bar" data-percent="70"></div>
+              </div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-solid fa-database"></i> PostgreSQL &amp; Supabase</span>
+                <span class="skill-percent">80%</span>
+              </div>
+              <div class="skill-progress-container">
+                <div class="skill-progress-bar" data-percent="80"></div>
+              </div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-brands fa-linux"></i> Linux Admin</span>
+                <span class="skill-percent">80%</span>
+              </div>
+              <div class="skill-progress-container">
+                <div class="skill-progress-bar" data-percent="80"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Networking Protocols -->
+        <div class="skills-category glass-card">
+          <h3 class="category-title"><i class="fa-solid fa-network-wired"></i> Networks &amp; Hardware</h3>
+          <div class="skill-card-detailed">
+            <div class="skill-row">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-solid fa-diagram-project"></i> TCP/IP, LAN/WAN</span>
+                <span class="skill-percent">80%</span>
+              </div>
+              <div class="skill-progress-container">
+                <div class="skill-progress-bar" data-percent="80"></div>
+              </div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-solid fa-shield-halved"></i> Subnetting &amp; Firewalls</span>
+                <span class="skill-percent">75%</span>
+              </div>
+              <div class="skill-progress-container">
+                <div class="skill-progress-bar" data-percent="75"></div>
+              </div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-info">
+                <span class="skill-name"><i class="fa-solid fa-microchip"></i> System Admin &amp; Hardware</span>
+                <span class="skill-percent">80%</span>
+              </div>
+              <div class="skill-progress-container">
+                <div class="skill-progress-bar" data-percent="80"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="section-header">
+        <p class="section-subtitle">Showcase</p>
+        <h2 class="section-title">Selected Projects</h2>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1: NetVision AI -->
+        <div class="project-card glass-card">
+          <div class="project-header-row">
+            <span class="project-status status-dev">Under Development</span>
+            <span class="tech-chip">AI Engine</span>
+          </div>
+          <h3>NetVision AI Monitor</h3>
+          <p class="project-desc">AI-powered enterprise network monitoring platform featuring real-time packet capturing, anomaly detection, predictive traffic analytics, and automated device discovery.</p>
+          <div class="tech-chips">
+            <span class="tech-chip">FastAPI</span>
+            <span class="tech-chip">PostgreSQL</span>
+            <span class="tech-chip">Redis</span>
+            <span class="tech-chip">RabbitMQ</span>
+            <span class="tech-chip">Scapy</span>
+            <span class="tech-chip">Celery</span>
+            <span class="tech-chip">Docker</span>
+          </div>
+          <div class="accordion">
+            <button class="accordion-trigger">Key Features &amp; Architecture <i class="fa-solid fa-chevron-down"></i></button>
+            <div class="accordion-content">
+              <ul class="feature-list">
+                <li>Automated packet sniffing &amp; custom parsing using Scapy &amp; PyShark.</li>
+                <li>Async task execution handled via Celery and RabbitMQ queues.</li>
+                <li>Time-series anomaly forecasting with machine learning models.</li>
+                <li>Robust containerized deployment leveraging multi-stage Docker builds.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/usharma24" class="btn btn-secondary" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>
+            <button class="btn btn-secondary btn-disabled" disabled><i class="fa-solid fa-display"></i> Demo</button>
+            <button class="btn btn-secondary btn-disabled" disabled><i class="fa-solid fa-circle-info"></i> Info</button>
+          </div>
+        </div>
+
+        <!-- Project 2: Aegis Smart LPR (Vehicle OCR) -->
+        <div class="project-card glass-card">
+          <div class="project-header-row">
+            <span class="project-status status-active">Production</span>
+            <span class="tech-chip">Computer Vision</span>
+          </div>
+          <h3>Aegis License Plate OCR</h3>
+          <p class="project-desc">Real-time Automatic Number Plate Recognition (ANPR) and Vehicle OCR system executing localized object detection and text extraction from live traffic feeds.</p>
+          <div class="tech-chips">
+            <span class="tech-chip">YOLOv8</span>
+            <span class="tech-chip">EasyOCR</span>
+            <span class="tech-chip">Flask</span>
+            <span class="tech-chip">Flutter</span>
+            <span class="tech-chip">MongoDB</span>
+          </div>
+          <div class="accordion">
+            <button class="accordion-trigger">Key Features &amp; Architecture <i class="fa-solid fa-chevron-down"></i></button>
+            <div class="accordion-content">
+              <ul class="feature-list">
+                <li>YOLOv8 deep learning model fine-tuned on custom license plate datasets.</li>
+                <li>Character extraction pipeline engineered using high-accuracy EasyOCR configurations.</li>
+                <li>API backend endpoints powered by Flask for mobile Flutter synchronization.</li>
+                <li>Real-time vehicle search log indexing in MongoDB databases.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/usharma24" class="btn btn-secondary" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>
+            <button class="btn btn-secondary btn-disabled" disabled><i class="fa-solid fa-display"></i> Demo</button>
+            <button class="btn btn-secondary btn-disabled" disabled><i class="fa-solid fa-circle-info"></i> Info</button>
+          </div>
+        </div>
+
+        <!-- Project 3: JARVIS Native AI Assistant -->
+        <div class="project-card glass-card">
+          <div class="project-header-row">
+            <span class="project-status status-active">Stable</span>
+            <span class="tech-chip">Generative AI</span>
+          </div>
+          <h3>JARVIS Native Assistant</h3>
+          <p class="project-desc">Voice-controlled personal AI assistant with contextual workspace memory, persistent execution loops, and low-latency audio processing.</p>
+          <div class="tech-chips">
+            <span class="tech-chip">Gemini API</span>
+            <span class="tech-chip">React</span>
+            <span class="tech-chip">Node.js</span>
+            <span class="tech-chip">Express</span>
+            <span class="tech-chip">LiveKit</span>
+          </div>
+          <div class="accordion">
+            <button class="accordion-trigger">Key Features &amp; Architecture <i class="fa-solid fa-chevron-down"></i></button>
+            <div class="accordion-content">
+              <ul class="feature-list">
+                <li>Real-time voice parsing integration leveraging Google's Gemini LLM.</li>
+                <li>WebSocket-based persistent connections for live audio processing.</li>
+                <li>Execution scripts to automate files, application launches, and system stats queries.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/usharma24" class="btn btn-secondary" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>
+            <button class="btn btn-secondary btn-disabled" disabled><i class="fa-solid fa-display"></i> Demo</button>
+            <button class="btn btn-secondary btn-disabled" disabled><i class="fa-solid fa-circle-info"></i> Info</button>
+          </div>
+        </div>
+
+        <!-- Project 4: AutoMind -->
+        <div class="project-card glass-card">
+          <div class="project-header-row">
+            <span class="project-status status-active">Active</span>
+            <span class="tech-chip">Machine Learning</span>
+          </div>
+          <h3>AutoMind Platform</h3>
+          <p class="project-desc">Automated data profiling and automated machine learning analysis platform designed to digest custom datasets and export model reports.</p>
+          <div class="tech-chips">
+            <span class="tech-chip">Python</span>
+            <span class="tech-chip">Pandas</span>
+            <span class="tech-chip">Scikit-Learn</span>
+            <span class="tech-chip">NumPy</span>
+          </div>
+          <div class="accordion">
+            <button class="accordion-trigger">Key Features &amp; Architecture <i class="fa-solid fa-chevron-down"></i></button>
+            <div class="accordion-content">
+              <ul class="feature-list">
+                <li>Automated column type parsing and profiling configurations.</li>
+                <li>Auto-feature engineering and scaling pipeline integrations.</li>
+                <li>Multi-algorithm classification and regression comparison charts.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/usharma24" class="btn btn-secondary" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>
+            <button class="btn btn-secondary btn-disabled" disabled><i class="fa-solid fa-display"></i> Demo</button>
+            <button class="btn btn-secondary btn-disabled" disabled><i class="fa-solid fa-circle-info"></i> Info</button>
+          </div>
+        </div>
+
+        <!-- Project 5: Career Coach AI -->
+        <div class="project-card glass-card">
+          <div class="project-header-row">
+            <span class="project-status status-active">Active</span>
+            <span class="tech-chip">Generative AI</span>
+          </div>
+          <h3>Career Coach AI</h3>
+          <p class="project-desc">AI-driven mentorship application providing interactive roleplay interviews, resume reviews, and personalized career progression paths.</p>
+          <div class="tech-chips">
+            <span class="tech-chip">Python</span>
+            <span class="tech-chip">Gemini API</span>
+            <span class="tech-chip">Streamlit</span>
+            <span class="tech-chip">LangChain</span>
+          </div>
+          <div class="accordion">
+            <button class="accordion-trigger">Key Features &amp; Architecture <i class="fa-solid fa-chevron-down"></i></button>
+            <div class="accordion-content">
+              <ul class="feature-list">
+                <li>Structured system instructions mapping interview strategies.</li>
+                <li>Personalized gap analysis based on industry job listings.</li>
+                <li>Memory vectors to save context across coaching interactions.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/usharma24" class="btn btn-secondary" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>
+            <button class="btn btn-secondary btn-disabled" disabled><i class="fa-solid fa-display"></i> Demo</button>
+            <button class="btn btn-secondary btn-disabled" disabled><i class="fa-solid fa-circle-info"></i> Info</button>
+          </div>
+        </div>
+
+        <!-- Project 6: IMS (Inventory Management System) -->
+        <div class="project-card glass-card">
+          <div class="project-header-row">
+            <span class="project-status status-active">Active</span>
+            <span class="tech-chip">Backend System</span>
+          </div>
+          <h3>Enterprise IMS</h3>
+          <p class="project-desc">Enterprise-grade inventory management and asset tracking system with real-time analytics dashboards and transactional security controls.</p>
+          <div class="tech-chips">
+            <span class="tech-chip">Python</span>
+            <span class="tech-chip">Flask</span>
+            <span class="tech-chip">SQLAlchemy</span>
+            <span class="tech-chip">MySQL</span>
+            <span class="tech-chip">ChartJS</span>
+          </div>
+          <div class="accordion">
+            <button class="accordion-trigger">Key Features &amp; Architecture <i class="fa-solid fa-chevron-down"></i></button>
+            <div class="accordion-content">
+              <ul class="feature-list">
+                <li>Responsive inventory management lists with live search indexing.</li>
+                <li>Secure transactional checkouts guarding database integrity.</li>
+                <li>Interactive analytics graphs mapping sales margins and trends.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/usharma24" class="btn btn-secondary" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>
+            <button class="btn btn-secondary btn-disabled" disabled><i class="fa-solid fa-display"></i> Demo</button>
+            <button class="btn btn-secondary btn-disabled" disabled><i class="fa-solid fa-circle-info"></i> Info</button>
+          </div>
+        </div>
+
+        <!-- Project 7: Gesture Control -->
+        <div class="project-card glass-card">
+          <div class="project-header-row">
+            <span class="project-status status-active">Active</span>
+            <span class="tech-chip">Computer Vision</span>
+          </div>
+          <h3>Gesture Control Unit</h3>
+          <p class="project-desc">Real-time computer vision system recognizing hand gestures to interact with physical desktop settings and window systems.</p>
+          <div class="tech-chips">
+            <span class="tech-chip">Python</span>
+            <span class="tech-chip">OpenCV</span>
+            <span class="tech-chip">MediaPipe</span>
+            <span class="tech-chip">PyAutoGUI</span>
+          </div>
+          <div class="accordion">
+            <button class="accordion-trigger">Key Features &amp; Architecture <i class="fa-solid fa-chevron-down"></i></button>
+            <div class="accordion-content">
+              <ul class="feature-list">
+                <li>High accuracy landmark coordinate extraction using MediaPipe.</li>
+                <li>Virtual mouse mappings and multi-gesture triggers (scroll, click, drag).</li>
+                <li>Configured custom bounds preventing mouse cursor jittering.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/usharma24" class="btn btn-secondary" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>
+            <button class="btn btn-secondary btn-disabled" disabled><i class="fa-solid fa-display"></i> Demo</button>
+            <button class="btn btn-secondary btn-disabled" disabled><i class="fa-solid fa-circle-info"></i> Info</button>
+          </div>
+        </div>
+
+        <!-- Project 8: TicketIQ -->
+        <div class="project-card glass-card">
+          <div class="project-header-row">
+            <span class="project-status status-active">Active</span>
+            <span class="tech-chip">Web App</span>
+          </div>
+          <h3>TicketIQ Platform</h3>
+          <p class="project-desc">Advanced event ticketing management web system featuring ticket generation, seat reservation grids, and transaction safety controls.</p>
+          <div class="tech-chips">
+            <span class="tech-chip">Python</span>
+            <span class="tech-chip">Django</span>
+            <span class="tech-chip">JavaScript</span>
+            <span class="tech-chip">MySQL</span>
+            <span class="tech-chip">Bootstrap</span>
+          </div>
+          <div class="accordion">
+            <button class="accordion-trigger">Key Features &amp; Architecture <i class="fa-solid fa-chevron-down"></i></button>
+            <div class="accordion-content">
+              <ul class="feature-list">
+                <li>Relational database scheme mapped with SQLAlchemy models in MySQL.</li>
+                <li>QR-code generation system for fast ticket entry validation.</li>
+                <li>Secured role validation permissions for administrators, vendors, and clients.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/usharma24" class="btn btn-secondary" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>
+            <button class="btn btn-secondary btn-disabled" disabled><i class="fa-solid fa-display"></i> Demo</button>
+            <button class="btn btn-secondary btn-disabled" disabled><i class="fa-solid fa-circle-info"></i> Info</button>
+          </div>
+        </div>
+
+        <!-- Project 9: Library Automation System -->
+        <div class="project-card glass-card">
+          <div class="project-header-row">
+            <span class="project-status status-active">Archive</span>
+            <span class="tech-chip">Software Utility</span>
+          </div>
+          <h3>Library Automation</h3>
+          <p class="project-desc">Software system automating book check-in/out registers, fine calculations, category lists, and user membership profiles.</p>
+          <div class="tech-chips">
+            <span class="tech-chip">Python</span>
+            <span class="tech-chip">Tkinter</span>
+            <span class="tech-chip">SQLite</span>
+            <span class="tech-chip">Pillow</span>
+          </div>
+          <div class="accordion">
+            <button class="accordion-trigger">Key Features &amp; Architecture <i class="fa-solid fa-chevron-down"></i></button>
+            <div class="accordion-content">
+              <ul class="feature-list">
+                <li>Tkinter GUI desktop design with simple state updates.</li>
+                <li>Database tables structured in lightweight SQLite relational schemas.</li>
+                <li>PDF auto-generation logs for inventory transactions.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/usharma24" class="btn btn-secondary" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>
+            <button class="btn btn-secondary btn-disabled" disabled><i class="fa-solid fa-display"></i> Demo</button>
+            <button class="btn btn-secondary btn-disabled" disabled><i class="fa-solid fa-circle-info"></i> Info</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Interests Section -->
+    <section class="section" id="experience">
+      <div class="section-header">
+        <p class="section-subtitle">Aspiration</p>
+        <h2 class="section-title">Professional Interests</h2>
+      </div>
+      <div class="interest-grid">
+        <div class="interest-card glass-card">
+          <div class="interest-icon"><i class="fa-solid fa-brain"></i></div>
+          <span class="interest-name">AI Engineering</span>
+        </div>
+        <div class="interest-card glass-card">
+          <div class="interest-icon"><i class="fa-solid fa-terminal"></i></div>
+          <span class="interest-name">Backend Development</span>
+        </div>
+        <div class="interest-card glass-card">
+          <div class="interest-icon"><i class="fa-solid fa-eye"></i></div>
+          <span class="interest-name">Computer Vision</span>
+        </div>
+        <div class="interest-card glass-card">
+          <div class="interest-icon"><i class="fa-solid fa-network-wired"></i></div>
+          <span class="interest-name">Networking</span>
+        </div>
+        <div class="interest-card glass-card">
+          <div class="interest-icon"><i class="fa-solid fa-gears"></i></div>
+          <span class="interest-name">Automation Systems</span>
+        </div>
+        <div class="interest-card glass-card">
+          <div class="interest-icon"><i class="fa-solid fa-server"></i></div>
+          <span class="interest-name">Enterprise Software</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section" id="education">
+      <div class="section-header">
+        <p class="section-subtitle">Academic Path</p>
+        <h2 class="section-title">Education</h2>
+      </div>
+      
+      <div class="glass-card">
+        <div class="education-timeline">
+          <!-- Integrated MSc IT -->
+          <div class="education-item">
+            <div class="education-dot"></div>
+            <span class="education-badge">Currently: Semester 9</span>
+            <h3 class="education-title">Integrated Master of Science in Information Technology (IMSc(IT))</h3>
+            <p class="education-school">GLS University, FCAIT - Ahmedabad, India</p>
+            <p class="education-desc">Cumulative Bachelor GPA: <strong>8.28</strong>. Specializing in Artificial Intelligence, Machine Learning, and Computer Vision workflows.</p>
+            <div class="coursework-container">
+              <span class="coursework-tag">Artificial Intelligence</span>
+              <span class="coursework-tag">Machine Learning</span>
+              <span class="coursework-tag">Computer Vision</span>
+              <span class="coursework-tag">Data Mining</span>
+              <span class="coursework-tag">Data Warehousing</span>
+              <span class="coursework-tag">Database Systems</span>
+              <span class="coursework-tag">Web Development</span>
+              <span class="coursework-tag">Computer Networks</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="section" id="certifications">
+      <div class="section-header">
+        <p class="section-subtitle">Credentials</p>
+        <h2 class="section-title">Certifications</h2>
+      </div>
+
+      <div class="certifications-grid">
+        <!-- Google Cloud Gemini Card -->
+        <div class="cert-card glass-card">
+          <div class="cert-badge-wrapper" id="cert-img-gcp">
+            <img src="{{ url_for('static', filename='Create Your First Gemini Enterprise Application.png') }}" alt="Google Cloud Gemini Badge" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+            <i class="fa-brands fa-google" style="display:none; font-size:1.75rem;"></i>
+          </div>
+          <div class="cert-details">
+            <h4>Gemini Enterprise App</h4>
+            <p class="cert-issuer">Google Cloud Skill Badge</p>
+          </div>
+        </div>
+
+        <!-- AWS Prompt Engineering Card -->
+        <div class="cert-card glass-card">
+          <div class="cert-badge-wrapper" id="cert-img-aws">
+            <img src="{{ url_for('static', filename='Foundations of Prompt Engineering_001.jpg') }}" alt="AWS Prompt Engineering Badge" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+            <i class="fa-brands fa-aws" style="display:none; font-size:1.75rem;"></i>
+          </div>
+          <div class="cert-details">
+            <h4>Prompt Engineering Foundations</h4>
+            <p class="cert-issuer">AWS Training (June 2026)</p>
+          </div>
+        </div>
+
+        <!-- Microsoft Data Analysis Card -->
+        <div class="cert-card glass-card">
+          <div class="cert-badge-wrapper" id="cert-img-ms-data">
+            <img src="{{ url_for('static', filename='Explore and Analyze Data With Python_001.jpg') }}" alt="Microsoft Data Analysis Badge" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+            <i class="fa-brands fa-microsoft" style="display:none; font-size:1.75rem;"></i>
+          </div>
+          <div class="cert-details">
+            <h4>Explore &amp; Analyze Data (Python)</h4>
+            <p class="cert-issuer">Microsoft Learn (June 2026)</p>
+          </div>
+        </div>
+
+        <!-- Copilot for Startups Card -->
+        <div class="cert-card glass-card">
+          <div class="cert-badge-wrapper" id="cert-img-copilot">
+            <img src="{{ url_for('static', filename='Introduction to Copilot for Startups_001.jpg') }}" alt="Copilot for Startups Badge" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+            <i class="fa-solid fa-rocket" style="display:none; font-size:1.75rem;"></i>
+          </div>
+          <div class="cert-details">
+            <h4>Introduction to Copilot for Startups</h4>
+            <p class="cert-issuer">Microsoft &amp; Simplilearn (June 2026)</p>
+          </div>
+        </div>
+
+        <!-- Deloitte Card -->
+        <div class="cert-card glass-card">
+          <div class="cert-badge-wrapper" id="cert-img-deloitte">
+            <img src="{{ url_for('static', filename='Data Analytics Job Simulation - DELOITTE_001.jpg') }}" alt="Deloitte Job Sim Badge" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+            <i class="fa-solid fa-chart-simple" style="display:none; font-size:1.75rem;"></i>
+          </div>
+          <div class="cert-details">
+            <h4>Data Analytics Job Simulation</h4>
+            <p class="cert-issuer">Deloitte via Forage (June 2026)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="section-header">
+        <p class="section-subtitle">Communication</p>
+        <h2 class="section-title">Get In Touch</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-meta">
+          <!-- Availability Status Banner -->
+          <div class="availability-banner">
+            <span class="availability-indicator"></span>
+            <span>Available for Internships &amp; Roles</span>
+          </div>
+
+          <div class="contact-channels">
+            <a href="mailto:sharmaujjwal242003@gmail.com" class="contact-channel-item">
+              <div class="contact-channel-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <p style="font-size: 0.75rem; text-transform: uppercase; color: var(--text-muted);">Email</p>
+                <p style="color: #fff; font-size: 0.95rem;">sharmaujjwal242003@gmail.com</p>
+              </div>
+            </a>
+            <a href="tel:+919375059900" class="contact-channel-item">
+              <div class="contact-channel-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <p style="font-size: 0.75rem; text-transform: uppercase; color: var(--text-muted);">Phone</p>
+                <p style="color: #fff; font-size: 0.95rem;">+91 93750 59900</p>
+              </div>
+            </a>
+            <div class="contact-channel-item">
+              <div class="contact-channel-icon"><i class="fa-solid fa-map-marker-alt"></i></div>
+              <div>
+                <p style="font-size: 0.75rem; text-transform: uppercase; color: var(--text-muted);">Location</p>
+                <p style="color: #fff; font-size: 0.95rem;">Ahmedabad, Gujarat, IN 382470</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-socials">
+            <a href="https://github.com/usharma24" target="_blank" rel="noopener noreferrer" class="contact-social-btn" aria-label="GitHub Profile"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/ujjwal-d-sharma/" target="_blank" rel="noopener noreferrer" class="contact-social-btn" aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/_.ujjwal24_pvt._" target="_blank" rel="noopener noreferrer" class="contact-social-btn" aria-label="Instagram Profile"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+
+          <a href="#" class="btn btn-secondary" style="width: fit-content;"><i class="fa-solid fa-file-arrow-down"></i> Download Resume</a>
+        </div>
+
+        <div class="contact-form-card glass-card">
+          <form id="contact-form" action="#" method="POST">
+            <div class="form-group-row">
+              <div class="form-control" style="margin-bottom: 1rem;">
+                <label for="form-name">Name</label>
+                <input type="text" id="form-name" name="name" class="form-input" placeholder="Elon Musk" required/>
+              </div>
+              <div class="form-control" style="margin-bottom: 1rem;">
+                <label for="form-email">Email</label>
+                <input type="email" id="form-email" name="email" class="form-input" placeholder="elon@spacex.com" required/>
+              </div>
+            </div>
+            <div class="form-control" style="margin-bottom: 1.25rem;">
+              <label for="form-subject">Subject</label>
+              <input type="text" id="form-subject" name="subject" class="form-input" placeholder="Enterprise Project Inquiry" required/>
+            </div>
+            <div class="form-control" style="margin-bottom: 1.5rem;">
+              <label for="form-message">Message</label>
+              <textarea id="form-message" name="message" class="form-input" rows="5" placeholder="Let's build something out of this world..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="app-container footer-content">
+      <p class="footer-copyright">&copy; 2026 Ujjwal Sharma. Built with Space Aesthetics.</p>
+      <div class="footer-links">
+        <a href="#hero" class="footer-link">Home</a>
+        <a href="#about" class="footer-link">About</a>
+        <a href="#projects" class="footer-link">Projects</a>
+        <a href="#contact" class="footer-link">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back to Top Button -->
+  <a href="#hero" class="back-to-top" aria-label="Scroll to Top"><i class="fa-solid fa-arrow-up"></i></a>
+
+  <!-- Script Files Links -->
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
